@@ -1,0 +1,20 @@
+# XDF Migration Tool v1.0 Requirements
+# Standard library only - no external dependencies required
+
+# Python version requirement: >= 3.8
+
+# All functionality uses built-in Python modules:
+# - xml.etree.ElementTree for XML processing
+# - struct for binary data handling  
+# - pathlib for file path operations
+# - dataclasses for data models
+# - typing for type hints
+# - logging for comprehensive logging
+# - argparse for command line interface
+# - copy for object copying
+# - re for regular expressions
+
+# Optional: For development and testing
+# pytest>=6.0.0
+# black>=21.0.0
+# mypy>=0.910
